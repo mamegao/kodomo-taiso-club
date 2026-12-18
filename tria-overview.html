@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026年度（令和8年度）子ども体操クラブ 案内・会則</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Zen Maru Gothic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Zen Maru Gothic"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+            },
+            accent: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: "Zen Maru Gothic", sans-serif;
+      background-color: #f0f9f8;
+      color: #334155;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* スムーズスクロール */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* 印刷用スタイル */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10.5pt;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .tab-panel {
+        display: block !important;
+        opacity: 1 !important;
+      }
+      .print-break-before {
+        page-break-before: always;
+      }
+      .card-box {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        break-inside: avoid;
+        margin-bottom: 12px !important;
+      }
+      header {
+        background: none !important;
+        color: #0f766e !important;
+        border-bottom: 2px solid #0f766e;
+        padding: 12px 0 !important;
+      }
+      header * {
+        color: #0f766e !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ヘッダー -->
+  <header class="bg-gradient-to-r from-brand-600 via-brand-500 to-teal-400 text-white shadow-md">
+    <div class="max-w-4xl mx-auto px-4 py-8 sm:py-10 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm text-white text-xs sm:text-sm font-bold px-3 py-1 rounded-full mb-3">
+          <span>西東京市</span>
+          <span>•</span>
+          <span>1979年発足</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight leading-snug">
+          2026年度（令和8年度）<br class="sm:hidden">子ども体操クラブ
+        </h1>
+        <p class="mt-2 text-brand-50 text-sm sm:text-base font-medium">
+          案内・申し合わせ事項・運協について ／ 子ども体操クラブ会則
+        </p>
+      </div>
+      <!-- Topへ戻る＆印刷ボタン（画面表示時のみ） -->
+      <div class="no-print flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+        <a href="index.html" class="inline-flex items-center gap-1.5 bg-brand-800/40 hover:bg-brand-800/60 text-white border border-white/40 font-bold px-4 py-2.5 rounded-2xl shadow-sm transition active:scale-95 text-sm">
+          <span>🏠</span>
+          <span>Topへ戻る</span>
+        </a>
+        <button onclick="window.print()" class="inline-flex items-center gap-2 bg-white text-brand-700 hover:bg-accent-50 font-bold px-5 py-2.5 rounded-2xl shadow-sm transition active:scale-95 cursor-pointer text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          印刷・PDF保存
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- タブナビゲーション（画面表示時のみ） -->
+  <nav class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-brand-100 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-2.5 flex gap-2 sm:gap-3 justify-center flex-wrap">
+      <button id="tab-trial" onclick="switchTab('trial')" class="flex-1 min-w-[150px] sm:flex-none sm:min-w-[210px] py-2.5 px-3 sm:px-4 rounded-2xl font-bold text-xs sm:text-sm md:text-base transition flex items-center justify-center gap-1.5 bg-accent-500 text-white shadow-sm cursor-pointer">
+        <span>🎤</span>
+        <span>体験説明ガイド</span>
+      </button>
+      <button id="tab-guide" onclick="switchTab('guide')" class="flex-1 min-w-[150px] sm:flex-none sm:min-w-[210px] py-2.5 px-3 sm:px-4 rounded-2xl font-bold text-xs sm:text-sm md:text-base transition flex items-center justify-center gap-1.5 bg-brand-50 text-brand-700 hover:bg-brand-100 cursor-pointer">
+        <span>📋</span>
+        <span>申し合わせ・運協</span>
+      </button>
+      <button id="tab-rules" onclick="switchTab('rules')" class="flex-1 min-w-[150px] sm:flex-none sm:min-w-[210px] py-2.5 px-3 sm:px-4 rounded-2xl font-bold text-xs sm:text-sm md:text-base transition flex items-center justify-center gap-1.5 bg-brand-50 text-brand-700 hover:bg-brand-100 cursor-pointer">
+        <span>📖</span>
+        <span>会則（全13条）</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- メインコンテンツ -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6 sm:py-8 space-y-6">
+
+    <!-- =========================================================
+         タブ0：子ども体操クラブ 体験説明ガイド（コース役員用）
+         ========================================================= -->
+    <section id="panel-trial" class="tab-panel space-y-5">
+
+      <!-- タイトル＆進捗バー -->
+      <div class="card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-accent-200 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="inline-block bg-accent-100 text-accent-600 text-xs font-bold px-3 py-0.5 rounded-full mb-1.5">コース役員用・兼・配布資料</span>
+            <h2 class="text-xl sm:text-2xl font-black text-brand-800">子ども体操クラブ 体験説明ガイド</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">各項目のチェックボックスを使って、説明漏れがないか確認しながらご案内いただけます。</p>
+          </div>
+          <div class="no-print flex items-center gap-2 shrink-0">
+            <button onclick="resetTrialChecks()" class="text-xs font-bold text-slate-500 hover:text-brand-700 bg-slate-100 hover:bg-brand-50 px-3 py-2 rounded-xl transition cursor-pointer">
+              チェックをリセット
+            </button>
+          </div>
+        </div>
+        <!-- 進捗表示 -->
+        <div class="no-print bg-brand-50 rounded-2xl p-3 border border-brand-100">
+          <div class="flex justify-between items-center text-xs sm:text-sm font-bold text-brand-800 mb-1.5">
+            <span>説明の進捗</span>
+            <span id="trial-progress-text">0 / 8 項目完了</span>
+          </div>
+          <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-brand-100">
+            <div id="trial-progress-bar" class="h-full bg-gradient-to-r from-brand-500 to-accent-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. 運営について（保護者主体） -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-2.5 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">1</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">👥 運営について（保護者主体）</h3>
+            </div>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 leading-relaxed pl-1">
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>会費を集めて、その会費で先生に来ていただいています。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>会長・副会長・会計・運協・コース役員といった役職があり、会員数にもよりますが<strong>2〜3年に一度くらい</strong>回ってきます。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>保護者のボランティアで成り立っているため、皆さんに役員になっていただきます。</span></li>
+              <li class="bg-brand-50/70 rounded-2xl p-3 text-sm text-slate-700 border border-brand-100">
+                <span class="font-bold text-brand-800">お仕事があってもできる程度の仕事内容と量です。</span><br>
+                （例：体験説明をしているコース役員は、施設予約・お月謝の集金・体験の方への説明などが主な仕事です）
+              </li>
+            </ul>
+          </div>
+        </label>
+      </article>
+
+      <!-- 2. 先生について -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-2.5 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">2</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">🤸 先生について</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-brand-50 rounded-2xl p-3.5 border border-brand-100">
+                <span class="text-xs font-bold text-brand-700">メイン指導員</span>
+                <p class="font-black text-brand-800 text-base mt-0.5">仙田先生</p>
+              </div>
+              <div class="bg-accent-50 rounded-2xl p-3.5 border border-accent-200">
+                <span class="text-xs font-bold text-accent-600">補助指導員</span>
+                <p class="font-black text-amber-800 text-base mt-0.5">館山先生</p>
+                <p class="text-xs text-slate-600 mt-0.5">※違う先生が来てくださる場合もあります</p>
+              </div>
+            </div>
+            <p class="text-sm text-slate-700 pl-1">保護者が会費から先生方に謝礼をお支払いしています。</p>
+          </div>
+        </label>
+      </article>
+
+      <!-- 3. 活動場所と時間・準備 -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-2.5 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">3</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">🏫 活動場所と準備</h3>
+            </div>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 leading-relaxed pl-1">
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>基本は<strong>谷戸小学校の体育館</strong>で活動しています。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>春・秋は学校行事が多いため体育館が使用できないことがあります（その場合は武道場、総合体育館などを使用します）。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>1コース・3コースは、それぞれマットや跳び箱の準備と片付けがあるため協力し合って行います。</span></li>
+            </ul>
+          </div>
+        </label>
+      </article>
+
+      <!-- 4. 各コースと対象年齢 -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-3 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">4</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">🎯 各コースと対象年齢</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 pl-1">基本は年齢で分かれていますが、能力により考慮があります。</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="bg-brand-50 border border-brand-200 rounded-2xl p-3.5 text-center">
+                <span class="inline-block bg-brand-600 text-white text-xs font-bold px-3 py-0.5 rounded-full mb-1.5">1コース</span>
+                <p class="font-black text-brand-800 text-base">未就学児</p>
+              </div>
+              <div class="bg-accent-50 border border-accent-200 rounded-2xl p-3.5 text-center">
+                <span class="inline-block bg-accent-500 text-white text-xs font-bold px-3 py-0.5 rounded-full mb-1.5">2コース</span>
+                <p class="font-black text-amber-800 text-base">小学1〜3年生</p>
+              </div>
+              <div class="bg-sky-50 border border-sky-200 rounded-2xl p-3.5 text-center">
+                <span class="inline-block bg-sky-600 text-white text-xs font-bold px-3 py-0.5 rounded-full mb-1.5">3コース</span>
+                <p class="font-black text-sky-900 text-base">小学4年生〜</p>
+                <p class="text-[11px] text-sky-700 mt-0.5">※中学生も在籍実績あり</p>
+              </div>
+            </div>
+          </div>
+        </label>
+      </article>
+
+      <!-- 5. 年間行事と年度スケジュール -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-3 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">5</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">🎉 年間行事と年度スケジュール</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 space-y-1">
+                <span class="inline-block bg-accent-500 text-white text-xs font-bold px-2.5 py-0.5 rounded-full">夏</span>
+                <h4 class="font-bold text-amber-900 text-base">お楽しみ会</h4>
+                <p class="text-xs sm:text-sm text-slate-700">体を使って遊ぶイベントで、1〜3コース合同で開催しています。</p>
+              </div>
+              <div class="bg-brand-50/80 border border-brand-200 rounded-2xl p-4 space-y-1">
+                <span class="inline-block bg-brand-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-full">1月頃</span>
+                <h4 class="font-bold text-brand-800 text-base">発表会</h4>
+                <p class="text-xs sm:text-sm text-slate-700">1年間の総まとめです。例：2コースのマット運動では前転・後転・側転・ロンダート、跳び箱を1人ずつ発表します。</p>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-brand-800 bg-slate-50 border border-slate-200 rounded-xl p-3">
+              📅 年度スケジュール：体操クラブは<strong>1月末が期末</strong>となり、<strong>2月から新年度</strong>が始まります。
+            </p>
+          </div>
+        </label>
+      </article>
+
+      <!-- 6. 会費について -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-3 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">6</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">💰 会費について</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-brand-50 rounded-2xl p-4 border border-brand-200 flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-bold text-brand-700">入会金</p>
+                  <p class="text-[11px] text-slate-600">保険料800円含む</p>
+                </div>
+                <p class="text-xl font-black text-brand-800">2,500円</p>
+              </div>
+              <div class="bg-accent-50 rounded-2xl p-4 border border-accent-200 flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-bold text-accent-600">月謝（1ヶ月）</p>
+                  <p class="text-[11px] text-slate-600">2ヶ月分を前納</p>
+                </div>
+                <p class="text-xl font-black text-amber-800">3,500円</p>
+              </div>
+            </div>
+            <ul class="space-y-1.5 text-sm text-slate-700 pl-1">
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span><strong>集金方法：</strong>2ヶ月に一度、<strong>偶数月</strong>に2ヶ月分（<strong>7,000円</strong>）をコース役員が集金します。（※今後、振込になる可能性あり）</span></li>
+              <li class="flex items-start gap-2"><span class="text-accent-600 font-bold">※</span><span>次年度以降は、<strong>更新料や施設利用料</strong>が発生します。</span></li>
+            </ul>
+          </div>
+        </label>
+      </article>
+
+      <!-- 7. 体験について -->
+      <article class="trial-item card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-brand-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-2.5 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-brand-100 text-brand-700 font-black text-xs px-2.5 py-1 rounded-xl">7</span>
+              <h3 class="font-bold text-base sm:text-lg text-slate-800">✨ 体験について</h3>
+            </div>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 leading-relaxed pl-1">
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>体験は<strong>2回まで無料</strong>です。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>体験の期間は<strong>1ヶ月以内程度</strong>とします。</span></li>
+              <li class="flex items-start gap-2"><span class="text-brand-600 font-bold">•</span><span>2回目の体験を希望される際は、<strong>体操クラブのアドレスかコース役員</strong>にご連絡ください。</span></li>
+            </ul>
+          </div>
+        </label>
+      </article>
+
+      <!-- 8. 入会が決まった後の流れ（TODO） -->
+      <article class="trial-item card-box bg-amber-50 rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-accent-400 transition-all duration-200">
+        <label class="flex items-start gap-3 sm:gap-4 cursor-pointer">
+          <input type="checkbox" class="trial-check no-print mt-1 w-5 h-5 accent-accent-600 rounded shrink-0 cursor-pointer" onchange="updateTrialProgress()">
+          <div class="space-y-2.5 w-full">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="bg-accent-500 text-white font-black text-xs px-2.5 py-1 rounded-xl">TODO</span>
+              <h3 class="font-bold text-base sm:text-lg text-amber-900">入会が決まった後の流れ（役員対応）</h3>
+            </div>
+            <ul class="space-y-2 text-sm sm:text-base text-amber-950 font-medium pl-1">
+              <li class="flex items-center gap-2 bg-white/80 rounded-xl px-3.5 py-2.5 border border-accent-200">
+                <span class="text-accent-600 font-black">1.</span>
+                <span>体育館の使用についての注意点を説明する（「申し合わせ・運協」タブ参照）</span>
+              </li>
+              <li class="flex items-center gap-2 bg-white/80 rounded-xl px-3.5 py-2.5 border border-accent-200">
+                <span class="text-accent-600 font-black">2.</span>
+                <span>コースのグループLINEに招待する</span>
+              </li>
+            </ul>
+          </div>
+        </label>
+      </article>
+
+    </section>
+
+    <!-- =========================================================
+         タブ1：申し合わせ事項・運協について
+         ========================================================= -->
+    <section id="panel-guide" class="tab-panel hidden print-break-before space-y-6">
+      <!-- 11. 総合体育館駐車場 -->
+      <article class="card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100 flex items-start gap-3 sm:gap-4">
+        <span class="shrink-0 w-9 h-9 rounded-2xl bg-brand-100 text-brand-700 font-black flex items-center justify-center text-base">11</span>
+        <div>
+          <h3 class="font-bold text-base sm:text-lg text-slate-800">総合体育館の駐車場について</h3>
+          <p class="text-sm sm:text-base text-slate-700 mt-1">総合体育館の駐車場については基本的に使えません。</p>
+        </div>
+      </article>
+
+      <!-- 12. その他 -->
+      <article class="card-box bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-100">
+        <div class="flex items-start gap-3 sm:gap-4">
+          <span class="shrink-0 w-9 h-9 rounded-2xl bg-brand-100 text-brand-700 font-black flex items-center justify-center text-base">12</span>
+          <div class="space-y-2.5 w-full">
+            <h3 class="font-bold text-base sm:text-lg text-slate-800">その他</h3>
+            <ul class="space-y-2 text-sm sm:text-base text-slate-700">
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-brand-600 shrink-0">①</span>
+                <span>
+                  練習時の服装は、体操着、ジャージ等の動きやすいものとします。（スカート、デニム不可）<br>
+                  <span class="text-xs sm:text-sm text-slate-600">※各自の判断で上履きの使用も可能です（寒さ・ケガの防止）</span>
+                </span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-brand-600 shrink-0">②</span>
+                <span>遅刻しないようにしましょう。（レッスン開始時間前に着替え、器具準備等をします）</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-brand-600 shrink-0">③</span>
+                <span>忘れ物に注意しましょう。</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="font-bold text-brand-600 shrink-0">④</span>
+                <span>小さいお子様については、各自責任もって管理してください。</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 運協の運営方法について -->
+      <div class="pt-4">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-2 h-8 bg-brand-500 rounded-full"></span>
+          <h2 class="text-xl sm:text-2xl font-black text-brand-800">2026年度の運協の運営方法について</h2>
+        </div>
+        <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-200 space-y-5">
+          <div class="flex items-start gap-3">
+            <span class="text-brand-600 text-lg font-bold shrink-0 mt-0.5">◆</span>
+            <p class="text-sm sm:text-base leading-relaxed text-slate-700">
+              運協とは<span class="font-bold text-brand-800">「施設開放運営協議会」</span>の略で、教育委員会の社会教育課が管轄しています。<br>
+              谷戸小学校施設開放事業の円滑かつ効果的な運営により、子どもたちへの安全な遊び場の確保ならびに、地域住民の文化・スポーツの振興をはかるための活動をし、市民生活の向上を図ることを目的としています。<br>
+              施設開放事業を実施するにあたり、月に1回程度会議を開催しています。<br>
+              構成は谷戸小学校保護者、教職員、利用団体の代表者からなります。
+            </p>
+          </div>
+          <div class="flex items-start gap-3 pt-4 border-t border-slate-100">
+            <span class="text-brand-600 text-lg font-bold shrink-0 mt-0.5">◆</span>
+            <div class="space-y-2 text-sm sm:text-base leading-relaxed text-slate-700">
+              <p>
+                現在谷戸小学校運協に団体登録している利用団体は、子ども体操クラブを含め<span class="font-bold text-brand-800">8団体</span>です。<br>
+                団体毎に利用する曜日が競合していないため、学校行事等で使用できない場合を除き、ほぼ希望通りの日時で学校施設を利用することができます。
+              </p>
+              <p class="bg-brand-50 rounded-2xl p-4 text-xs sm:text-sm text-slate-700 border border-brand-100">
+                （毎月利用団体から翌月の利用申請を受付け、運協の会議で利用を承認します。その後まだ空きがある場合は社会教育課で一般の利用申請を受付けています。利用をキャンセルする場合は、利用申請書を持参の上、社会教育課へ届出を行います。）
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         タブ2：子ども体操クラブ会則
+         ========================================================= -->
+    <section id="panel-rules" class="tab-panel hidden print-break-before space-y-6">
+
+      <div class="text-center py-2">
+        <h2 class="text-2xl sm:text-3xl font-black text-brand-800">子ども体操クラブ会則</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">令和8年2月1日施行（全13条）</p>
+      </div>
+
+      <!-- 第一章 総則 -->
+      <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-100 space-y-5">
+        <h3 class="inline-block bg-brand-600 text-white font-bold px-4 py-1.5 rounded-full text-sm sm:text-base">第一章 総則</h3>
+
+        <div class="space-y-1.5">
+          <h4 class="font-bold text-brand-800 text-base">第一条（名称）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会の名称は「子ども体操クラブ」とし、事務所を西東京市に置くものとします。</p>
+        </div>
+
+        <div class="space-y-1.5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第二条（目的）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">専門的な指導のもとで、体操を通じて子どもたちの運動機能を発達させるとともに、集団の中で個人の役割や責任感を学んでもらうことを目的とします。</p>
+        </div>
+
+        <div class="space-y-2 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第三条（活動）</h4>
+          <ol class="text-sm sm:text-base text-slate-700 pl-2 space-y-2">
+            <li><span class="font-bold">1</span> この会の運営は、会員の父母が担当し、技術指導員を2名以上依頼するものとします。</li>
+            <li>
+              <span class="font-bold">2</span> この会は、目的を達成するために次の活動を行います。
+              <ul class="mt-2 ml-4 space-y-1.5 text-sm sm:text-base text-slate-700">
+                <li>(1) 週1回の定期練習<br><span class="text-xs sm:text-sm text-slate-600 ml-5 inline-block">練習日は 年間48回と定め、夏季、冬季、その他休日は事前に会員にお知らせします。</span></li>
+                <li>(2) 年1回の発表会の開催についてはその年の総会にて決定</li>
+                <li>(3) 交流会・レクリエーションなど</li>
+                <li>(4) 運営のための役員会</li>
+                <li>(5) その他、本会の目的に必要な活動</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- 第二章 会費 -->
+      <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-100 space-y-5">
+        <h3 class="inline-block bg-brand-600 text-white font-bold px-4 py-1.5 rounded-full text-sm sm:text-base">第二章 会費</h3>
+
+        <div class="space-y-1.5">
+          <h4 class="font-bold text-brand-800 text-base">第四条（会員）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会の会員は、所定の入会手続を行い入会した児童及び生徒とします。</p>
+        </div>
+
+        <div class="space-y-5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第五条（会費等）</h4>
+
+          <!-- 1 会費一覧テーブル -->
+          <div class="space-y-2 pl-2">
+            <p class="font-bold text-sm sm:text-base text-slate-800">1 会費は以下の通りに徴収します。</p>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm border-collapse rounded-2xl overflow-hidden border border-brand-200">
+                <thead class="bg-brand-50 text-brand-800">
+                  <tr>
+                    <th class="py-2.5 px-4 text-left font-bold">項目</th>
+                    <th class="py-2.5 px-4 text-right font-bold whitespace-nowrap">金額（1人あたり）</th>
+                    <th class="py-2.5 px-4 text-left font-bold">備考</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-brand-100 bg-white">
+                  <tr>
+                    <td class="py-2.5 px-4 font-bold">(1) 入会金</td>
+                    <td class="py-2.5 px-4 text-right font-black text-brand-700">2,500円</td>
+                    <td class="py-2.5 px-4 text-xs sm:text-sm text-slate-600">ただし、保険料800円含む</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-4 font-bold">(2) 月会費</td>
+                    <td class="py-2.5 px-4 text-right font-black text-brand-700">3,500円</td>
+                    <td class="py-2.5 px-4 text-xs sm:text-sm text-slate-600">原則2ヶ月前納</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-4 font-bold">(3) 年間更新料</td>
+                    <td class="py-2.5 px-4 text-right font-black text-brand-700">1,000円</td>
+                    <td class="py-2.5 px-4 text-xs sm:text-sm text-slate-600">毎年2月1日時点在籍者</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-4 font-bold">(4) 施設利用料</td>
+                    <td class="py-2.5 px-4 text-right font-black text-brand-700">1,000円</td>
+                    <td class="py-2.5 px-4 text-xs sm:text-sm text-slate-600">兄弟・姉妹2人目以降は無料</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-4 font-bold">(5) ビジター</td>
+                    <td class="py-2.5 px-4 text-right font-black text-accent-600">1,500円 / 1回</td>
+                    <td class="py-2.5 px-4 text-xs sm:text-sm text-slate-600">月の途中入会及び退会後にレッスンを受ける場合</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2 会費の納入等 -->
+          <div class="space-y-2 pl-2">
+            <p class="font-bold text-sm sm:text-base text-slate-800">2 会費の納入等</p>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 ml-3">
+              <li>(1) 月会費は、原則、2ヶ月前納とします。</li>
+              <li>(2) 納入日は、偶数月の最初の活動日とし、各コース役員に納めます。</li>
+              <li>(3) 保険は会員全員が加入（ビジター除く）することとし、保険代は入会金と同時に各コース役員に納めます。</li>
+              <li>(4) 兄弟・姉妹が同時会員（ビジター除く）の場合、2人目以降、施設利用料は無料とします。</li>
+              <li>
+                (5) 毎年2月1日時点で在籍している会員は、施設利用料及び年間更新料を同年2月の最初の活動日に月会費と共に納めます。<br>
+                <span class="inline-block mt-1 underline decoration-brand-500 decoration-2 underline-offset-4 font-medium text-slate-800">
+                  ただし、小・中学校進学に伴い、3月末で退会する場合は発生しない。（財政・運営困難時の場合は、この限りではない。）
+                </span>
+              </li>
+              <li>(6) その他、発表会等の年次活動やレクリエーション等について、別途徴収することがあります。</li>
+            </ul>
+          </div>
+
+          <!-- 3 休会 -->
+          <div class="space-y-2 pl-2">
+            <p class="font-bold text-sm sm:text-base text-slate-800">3 休会</p>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 ml-3">
+              <li>(1) 前月末までにコース役員に休会届けを提出すること。</li>
+              <li>(2) けが・病気のために1か月以上休むことになった場合は、わかり次第、コース役員まで連絡すること。</li>
+              <li>(3) 休会期間中の会費は1ヶ月1,000円とする。<br><span class="text-xs sm:text-sm text-slate-600 ml-5 inline-block">ただし、過分に徴収した分は、翌月分に回します。</span></li>
+            </ul>
+          </div>
+
+          <!-- 4 退会 -->
+          <div class="space-y-2 pl-2">
+            <p class="font-bold text-sm sm:text-base text-slate-800">4 退会</p>
+            <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 ml-3">
+              <li>(1) 直前の集金日までにコース役員に退会届を提出すること。</li>
+              <li>(2) 一度納入された会費は、会員の都合による返金はいたしません。<br><span class="text-xs sm:text-sm text-slate-600 ml-5 inline-block">ただし、災害・疫病、その他の事案により教室を開催できない場合は、この限りではない。</span></li>
+              <li>(3) 3月末をもって退会する場合は次年度の保険手続きの関係上、3月の第一週までにコース役員に連絡すること。</li>
+            </ul>
+          </div>
+
+          <!-- 5 再入会 -->
+          <div class="space-y-1 pl-2">
+            <p class="font-bold text-sm sm:text-base text-slate-800">5 再入会</p>
+            <p class="text-sm sm:text-base text-slate-700 ml-3">一度退会された場合は入会金、保険代を再度支払う。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第三章 役員および機関 -->
+      <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-100 space-y-5">
+        <h3 class="inline-block bg-brand-600 text-white font-bold px-4 py-1.5 rounded-full text-sm sm:text-base">第三章 役員および機関</h3>
+
+        <div class="space-y-3">
+          <h4 class="font-bold text-brand-800 text-base">第六条（役員）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会は次の役員を置くこととします。</p>
+          <div class="flex flex-wrap gap-2 pl-2">
+            <span class="bg-brand-50 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">代表：1名</span>
+            <span class="bg-brand-50 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">副代表：1名</span>
+            <span class="bg-brand-50 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">会計：1名</span>
+            <span class="bg-brand-50 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">各コース役員：2名以上</span>
+            <span class="bg-brand-50 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">谷戸小運協：3名</span>
+          </div>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">役員の任期は一年とし（総会から総会まで）、再任は妨げません。</p>
+          <ul class="space-y-1.5 text-sm sm:text-base text-slate-700 pl-4">
+            <li>(1) 代表は、この会を代表し会の運営業務を統括します。</li>
+            <li>(2) 副代表は、代表を補佐し代表に事故がある時は職務を代行します。</li>
+            <li>(3) 会計は、会の会計を掌握し処理し収支の状況を総会に報告します。<br><span class="text-xs sm:text-sm text-slate-600 ml-5 inline-block">会計監査は、前年度の会計が、担当するものとします。</span></li>
+            <li>(5) コース役員は、主に各コースのとりまとめ役として活動施設の申し込み、各コース単位での会費を取りまとめることを担当します。</li>
+            <li>(6) 谷戸小運協は月1回の運営協議会会議に出席し活動に参加します。</li>
+          </ul>
+        </div>
+
+        <div class="space-y-1.5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第七条（機関）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会は次の機関をおきます。</p>
+          <ul class="text-sm sm:text-base text-slate-700 pl-6 space-y-1">
+            <li>(1) 総会</li>
+            <li>(2) 役員会</li>
+          </ul>
+        </div>
+
+        <div class="space-y-2 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第八条（総会）</h4>
+          <ol class="text-sm sm:text-base text-slate-700 pl-2 space-y-1.5">
+            <li><span class="font-bold">1</span> 総会は全会員の父母と技術指導員の参加によって構成され、この会の最高議決機関とし年1回以上開催します。</li>
+            <li><span class="font-bold">2</span> 総会は代表が召集します。</li>
+            <li><span class="font-bold">3</span> 総会は構成会員の世帯数の過半数の父母の出席を持って成立します（委任状を含む）。</li>
+            <li><span class="font-bold">4</span> 総会の議長は、原則として代表が勤めるものとします。</li>
+            <li>
+              <span class="font-bold">5</span> 総会は、次の事項を審議し、議決します。
+              <ul class="mt-1 ml-5 grid grid-cols-1 sm:grid-cols-2 gap-1 text-sm text-slate-700">
+                <li>(1) 当年度活動計画及び予算計画</li>
+                <li>(2) 前年の活動報告及び決算報告</li>
+                <li>(3) 役員の選出</li>
+                <li>(4) 会則の変更</li>
+                <li>(5) 技術指導員の謝礼に関すること</li>
+                <li>(6) その他必要な事項</li>
+              </ul>
+            </li>
+            <li><span class="font-bold">6</span> 総会の審議事項は、出席者の過半数の賛成をもって議決し、可否同数の場合は、議長によって決します。</li>
+          </ol>
+        </div>
+
+        <div class="space-y-1.5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第九条（役員会）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">役員会は、代表が必要に応じて召集する。</p>
+        </div>
+      </div>
+
+      <!-- 第四章 資金および会計 -->
+      <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-100 space-y-5">
+        <h3 class="inline-block bg-brand-600 text-white font-bold px-4 py-1.5 rounded-full text-sm sm:text-base">第四章 資金および会計</h3>
+
+        <div class="space-y-1.5">
+          <h4 class="font-bold text-brand-800 text-base">第十条（資金）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会の活動は、会費・助成金・寄付をもってこれに充てます。</p>
+        </div>
+
+        <div class="space-y-1.5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第十一条（会計）</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会の会計は、2月から1月までとします。</p>
+        </div>
+      </div>
+
+      <!-- 第五章 その他 -->
+      <div class="card-box bg-white rounded-3xl p-6 shadow-sm border border-brand-100 space-y-5">
+        <h3 class="inline-block bg-brand-600 text-white font-bold px-4 py-1.5 rounded-full text-sm sm:text-base">第五章 その他</h3>
+
+        <div class="space-y-1.5">
+          <h4 class="font-bold text-brand-800 text-base">第十二条</h4>
+          <p class="text-sm sm:text-base text-slate-700 pl-2">この会の活動中の事故については、当会及び技術指導員は一切の責任を負わないこととします。</p>
+        </div>
+
+        <div class="space-y-1.5 pt-3 border-t border-slate-100">
+          <h4 class="font-bold text-brand-800 text-base">第十三条</h4>
+          <ol class="text-sm sm:text-base text-slate-700 pl-2 space-y-1.5">
+            <li><span class="font-bold">1</span> この会の会則の変更は、総会の承認を必要とします。</li>
+            <li><span class="font-bold">2</span> この会則は、<span class="font-bold text-brand-700">令和8年2月1日</span>より施行いたします。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="mt-8 border-t border-brand-100 bg-white py-6 text-center text-xs sm:text-sm text-slate-500">
+    <p class="font-bold text-brand-700">2026年度（令和8年度）子ども体操クラブ（西東京市）</p>
+    <p class="mt-1">1979年発足 ／ 谷戸小学校施設開放運営協議会 登録団体</p>
+    <div class="no-print mt-4">
+      <a href="index.html" class="inline-flex items-center gap-1.5 bg-brand-50 hover:bg-brand-100 text-brand-800 border border-brand-200 font-bold px-4 py-2 rounded-2xl transition text-xs sm:text-sm">
+        <span>🏠</span>
+        <span>資料ポータルTopへ戻る</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- タブ切り替えスクリプト -->
+  <script>
+    function switchTab(tabName) {
+      const tabs = ['trial', 'guide', 'rules'];
+      const activeClasses = {
+        trial: ['bg-accent-500', 'text-white', 'shadow-sm'],
+        guide: ['bg-brand-600', 'text-white', 'shadow-sm'],
+        rules: ['bg-brand-600', 'text-white', 'shadow-sm']
+      };
+      const inactiveClasses = ['bg-brand-50', 'text-brand-700', 'hover:bg-brand-100'];
+
+      tabs.forEach(name => {
+        const panel = document.getElementById(`panel-${name}`);
+        const btn = document.getElementById(`tab-${name}`);
+        if (name === tabName) {
+          panel.classList.remove('hidden');
+          btn.classList.add(...activeClasses[name]);
+          btn.classList.remove(...inactiveClasses);
+        } else {
+          panel.classList.add('hidden');
+          btn.classList.remove(...activeClasses[name]);
+          btn.classList.add(...inactiveClasses);
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateTrialProgress() {
+      const checks = document.querySelectorAll('.trial-check');
+      const total = checks.length;
+      let checkedCount = 0;
+
+      checks.forEach(chk => {
+        const card = chk.closest('.trial-item');
+        if (chk.checked) {
+          checkedCount++;
+          card.classList.add('opacity-70', 'bg-slate-50');
+        } else {
+          card.classList.remove('opacity-70', 'bg-slate-50');
+        }
+      });
+
+      const pct = total === 0 ? 0 : Math.round((checkedCount / total) * 100);
+      document.getElementById('trial-progress-text').textContent = `${checkedCount} / ${total} 項目完了`;
+      document.getElementById('trial-progress-bar').style.width = `${pct}%`;
+    }
+
+    function resetTrialChecks() {
+      document.querySelectorAll('.trial-check').forEach(chk => {
+        chk.checked = false;
+      });
+      updateTrialProgress();
+    }
+  </script>
+</body>
+</html>
